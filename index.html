@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bics - Beyond the Ordinary</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+    <!-- Vídeo de Fundo -->
+    <div class="video-background">
+        <!-- Substitua 'seu-video.mp4' pelo caminho do vídeo que você baixou -->
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="/video/video.mp4" type="video/mp4">
+        </video>
+        <!-- Overlay branco para manter a estética clara -->
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <main class="content">
+        <h1 class="brand-title">BICS</h1>
+        <p class="brand-subtitle">Beyond The Ordinary</p>
+        
+        <div class="countdown" id="countdown">
+            <div class="time-box">
+                <span class="time-value" id="days">00</span>
+                <span class="time-label">Dias</span>
+            </div>
+            <div class="time-box">
+                <span class="time-value" id="hours">00</span>
+                <span class="time-label">Horas</span>
+            </div>
+            <div class="time-box">
+                <span class="time-value" id="minutes">00</span>
+                <span class="time-label">Minutos</span>
+            </div>
+            <div class="time-box">
+                <span class="time-value" id="seconds">00</span>
+                <span class="time-label">Segundos</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="/src/script.js"></script>
+</body>
+</html>
